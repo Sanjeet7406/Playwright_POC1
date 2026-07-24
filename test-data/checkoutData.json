@@ -1,0 +1,19 @@
+[
+    {
+        "testName": "End to End Checkout Flow",
+        "tag": "@smoke",
+        "email": "env",
+        "password": "env",
+        "products": [
+            {
+                "name": "Blue Top",
+                "actionAfterAdd": "continue"
+            },
+            {
+                "name": "Men Tshirt",
+                "actionAfterAdd": "cart"
+            }
+        ],
+        "comment": "Please deliver by 5 PM"
+    }
+]
